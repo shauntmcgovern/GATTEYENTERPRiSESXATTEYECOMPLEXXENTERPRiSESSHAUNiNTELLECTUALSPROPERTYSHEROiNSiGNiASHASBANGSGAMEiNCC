@@ -454,12 +454,13 @@ for example if it is a video game even a video game demo past released and it ha
 and what that did for the world wide web was put it in a distinct scholastic academic allegiant perspective the internet never has been put in before. So influential that technology we have at our behest. Now that Alexa is in the past, the internet has moved to
 other outlets for example the work of Sundar Pichai and Google and its creators Larry Page and Sergey Brin to the work of Tim Cook and that of Apple and finally Bill Gates, his work nowadays, and that of Microsoft. He has now moved Internet Archive into other areas.
 Further dignifying it as legitimate. Notice, that what was around other 'outlets' with copyrighted content is not around this place, the Internet Archive. That is because, it is a trove of what is available to you and I. It goes along the very same law that is what is
-available to another at a school be it public library of research or book study it is available to those that inquire. Simply inquire. You may find a book of research, a music album or a video game that you would like to use for your own purposes. Leaving you better off than before. That is which it was, is which what is what intellectual thought the very intellectual academic reason that you are here, now. Having that, that book past read. That music album listened to. The video game available played. You have siginified
+available to another at a school be it public library of research or book study it is available to those that inquire. Simply inquire. You may find a book of research, a music album or a video game that you would like to use for your own purposes. Leaving you better 
+off than before. That is which it was, is which what is what intellectual thought the very intellectual academic reason that you are here, now. Having that, that book past read. That music album listened to. The video game available played. You have siginified
 that you are the controller of your very own oasis, your own pre-emptive type of face. How you hold your very being, in to today. Meaning, you can now use it at your own dispose.
 ((Educational Thought))/:' {also:?/'}
 ((Terms of Engagement of Listening Mood/:'Playful Play Art of Decoration the very Decoration of Mood Signifying your Metal your Rock/Music:?/';)):?/'
 https://archive.org/details/pdfy-bJ5LV1tb2PUlELsx/mode/1up?ref=ol '(Seminar 20 of the Jacques Lacan covering Feminine Sexuality' of 1972)
-(Here is Lacans' "Speech and Language in Psychoanalysis" from '68) also one of the works available via' OpenLibrary and the Internet Archives owned by the late and the 'Great butt not late-yet (Brewster Kahle)'M.{M}.S.>{TT}::-;"-{'}+/[=]::-;
+(Here is Lacans' "Speech and Language in Psychoanalysis" from '68) also one of the works available via' OpenLibrary and the Internet Archives owned compository by the late and the 'Great butt not late-yet (Brewster Kahle)'M.{M}.S.>{TT}::-;"-{'}+/[=]::-;
     /'(https://archive.org/details/languageofselffu0000laca_q7m4/page/n3/mode/thumb)"-'
 Also, for further note the Lacanian psychoanalyst, Slavoj Žižek, works available currently (https://openlibrary.org/authors/OL3278524A/Slavoj_%C5%BDi%C5%BEek?mode=ebooks)'
 The InternetArchive is 30 years old, in terms of the internet that is lasting power. The OpenLibrary post-dates the InternetArchive by exactly ten years, making it now 20 years old online today. The moment of fact is this. There is a form of the internet and that
@@ -476,14 +477,21 @@ peoples across all countries, nations and lands. For this is a global supremacy 
 - Atari marketing.
     /what Atari doesn't do.
     /What could it be what could it lead to.
-    /Then is it not sound. What was once InfoGrames Interactive then Hasbro Interactive, which incoporated the board games and the handhelds that we all held dear to our hearts. Once of the reasons that the Atari system itself along with its games is still readily
-available is because it was created two dimensionally sound with its artwork and controls. First, the control of a two dimensional interface is what the gamer is after which leads to the gaming enticement of the over head style of gamelplay or a side scroller that
+    /Then is it not sound. What was once InfoGrames Interactive then Hasbro Interactive, which incorporated the board games and the handhelds that we all held dear to our hearts. One of the reasons that the Atari system itself along with its games is still readily
+available is because it was created two dimensionally sound with its artwork and controls. First, the control of a two dimensional interface is what the gamer is after which leads to the gaming enticement of the over head style of gameplay or a side scroller that
 captures the full effect. Its no funny business. Less thrills. Its more of a straight forward gaming experience. It then began to develop 3-d computer animations that import graphic designers and artists across the board. It was meant to mimic movies. Now with every
 movie you see the advancements in computer development. Yet, there is still very much a call to release an animated picture incorporating the old style of effects. Like for example the animation from the Asian countries abroad how it is remained true to this art. Of
-animation and that is what you are playing as a gamer of these original systems. These arcade boxes with a selection of games is enticing along with these clever stylish Atari handhelds available. Atari publishes games for Nintendo Switch 1 & 2, PlayStation, Gabe Newell's Steam / PC, Bill's Xbox and mobile OS's. Atari also offers the Atari 2600+ / 7800+ with a bundle of games as well.
+animation and that is what you are playing as a gamer of these original systems. These arcade boxes with a selection of games is enticing along with these clever and stylish Atari handhelds available. Atari publishes games for Nintendo Switch 1 & 2, PlayStation, 
+Gabe Newell's Steam / PC, Bill's Xbox and mobile OS's. Atari also offers the Atari 2600+ / 7800+ with a bundle of games as well.
 
 
 -OpenRCT'2) inclusion but also how big the programming machine known as the ''Wine'' used with Linux is and continues to be to this day and how it important it was for Linux.
+The reason Wine is so big and was til this day. Is because if your piece of software isn't available on Linux. Today most of your software is. Yet, you want to install iTunes to use it with your for example outdated iPhone (6s) you can with Wine.
+Everything is written for Windows. iOS had to do many things and conquer many obstacles for it to be the same amount of software offered as Microsoft and that monumental conclusion was seen in, similarity, when Microsoft Office was finally available
+across all platforms and devices. Linux offers a program called, Libre'Office, which is successful in this way that completes the port/translation and effectively the 'same bridge' of digital communication and expression of documents across all 
+available devices including the Linux(OS') you might have be it Fedora or Ubuntu these days. If it isn't available as a Debian file then you could perhaps install it running Wine which is a compatibility layer of Linux and Windows-gaming software executables or 
+its productivity softwares. So that is how OpenRCT2 was able to play and the development team that developed this, to have it be installed with 'Wine' on your personal Linux'Machine also developed the game known as' Open'Age of EmpiresII' as well.
+- https://github.com/SFTtech/openage (1.)/((s))"-{'}
 
 -Then that would mark the conclusion of the beginners guide into Game*)'Development and programming assistance and begin a new phase of business with interesting business
 entrepreneurs and landing big name companies(like Atari which went from InfoGrames Interactive/Hasbro/then to Atari) and such as.

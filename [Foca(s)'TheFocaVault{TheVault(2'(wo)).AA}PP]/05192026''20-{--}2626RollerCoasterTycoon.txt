@@ -487,10 +487,14 @@ Gabe Newell's Steam / PC, Bill's Xbox and mobile OS's. Atari also offers the Ata
 
 -OpenRCT'2) inclusion but also how big the programming machine known as the ''Wine'' used with Linux is and continues to be to this day and how it important it was for Linux.
 The reason Wine is so big and was til this day. Is because if your piece of software isn't available on Linux. Today most of your software is. Yet, you want to install iTunes to use it with your for example outdated iPhone (6s) you can with Wine.
-Everything is written for Windows. iOS had to do many things and conquer many obstacles for it to be the same amount of software offered as Microsoft and that monumental conclusion was seen in, similarity, when Microsoft Office was finally available
-across all platforms and devices. Linux offers a program called, Libre'Office, which is successful in this way that completes the port/translation and effectively the 'same bridge' of digital communication and expression of documents across all 
-available devices including the Linux(OS') you might have be it Fedora or Ubuntu these days. If it isn't available as a Debian file then you could perhaps install it running Wine which is a compatibility layer of Linux and Windows-gaming software executables or 
-its productivity softwares. So that is how OpenRCT2 was able to play and the development team that developed this, to have it be installed with 'Wine' on your personal Linux'Machine also developed the game known as' Open'Age of EmpiresII' as well.
+Everything is written for Windows. iOS had to do many things and conquer many obstacles for it to offer the same amount of software that is currently offered as Microsoft and that monumental conclusion was seen in, similarity, when Microsoft Office was finally 
+available across all platforms and devices. Linux offers a program called, Libre'Office, which is successful in this way which completes the port/translation and effectively the 'same bridge' of digital communication and expression of documents across all 
+available devices including the Linux(OS') you might have--be it Fedora or Ubuntu these days. If it isn't available as a Debian file then you could perhaps install it running Wine which is a compatibility layer of Linux and Windows-gaming software executables or 
+its productivity softwares. So that is how OpenRCT2 was able to play and the development team that developed this, to have it be installed with 'Wine' on your personal Linux'Machine and then this 'OpenRCT2' acted as a Linux 'wrapper' of what that did was
+was allow the player to use its RollerCoasterTycoonTwo iso and be able to play it on Roze's linux machine. 
+1. Unpack once with Wine: Run the Windows installer (wine setup.exe) so the original graphics, sounds, and scenario folders are extracted onto your drive (usually inside ~/.wine/drive_c/...).
+2. Play natively with OpenRCT2: Launch OpenRCT2 on Ubuntu, point it to that extracted folder once, and it runs the game natively on Linux from then on.
+The development team also developed the game known as' Open'Age of EmpiresII' as well.
 - https://github.com/SFTtech/openage (1.)/((s))"-{'}
 
 -Then that would mark the conclusion of the beginners guide into Game*)'Development and programming assistance and begin a new phase of business with interesting business

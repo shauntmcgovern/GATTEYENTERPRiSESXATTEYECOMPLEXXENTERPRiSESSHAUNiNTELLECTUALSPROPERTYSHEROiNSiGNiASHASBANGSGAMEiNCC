@@ -22,7 +22,71 @@ The Subversion of the Subject and the Dialectic of Desire in the Freudian Uncons
 Position of the Unconscious
 On Freud's "Trieb" and the Psychoanalyst's Desire
 Science and Truth
+
 ""Ecrits""/:-;'Jacques Lacan(.mr)
+""Strategy,Example,Purpose in Écrits
+Classical Rhetoric,"Catachresis, Hypallage",Proves that Freudian mechanisms (condensation/displacement) are exact structural equivalents of literary tropes.
+Archaic Psychiatry,"Transitivism, Automatism",Grounds abstract theory in concrete clinical observations of psychosis and infant development.
+Alchemical / Latin Terms,"Caput mortuum, Ex-sistence","Captures the stubborn, unassimilable remainder (the Real) that resists everyday language."/""
+-Rhetorical & Linguistic Obscurities
+In essays like "The Instance of the Letter" and "The Function and Field of Speech," Lacan raids classical rhetoric to show that the unconscious operates through intricate linguistic figures:
+Catachresis: A forced or "abusive" metaphor used when a language lacks a literal word for something (e.g., the "leg" of a table, or the "eye" of a needle). Lacan uses it to show that language
+is fundamentally built on gaps; metaphor is not just poetic decoration, it is a structural necessity to patch holes in the Symbolic order.
+Litotes: An understatement that expresses an affirmative by negating its contrary (e.g., saying "not bad" to mean "good"). Lacan cites litotes to explain how unconscious
+desire sneaks past censorship—saying something by pretending not to say it, much like Freud's concept of negation (Verneinung).
+Antonomasia: Substituting a descriptive title or epithet for a proper name (e.g., calling Aristotle "The Philosopher" or a seducer "a Don Juan").
+Lacan uses this to illustrate how a person’s unique identity is swallowed up and defined by social roles and master-signifiers.
+Hypallage: A rhetorical figure where a modifier is syntactically transferred from the noun it logically belongs to onto a neighboring word (e.g., "a sleepless bed" instead of "a sleepless person in bed").
+For Lacan, this demonstrates how unconscious affect slides across the signifying chain, attaching emotion to seemingly random objects.
+Semanteme: A linguistic unit carrying core lexical meaning (the root of a word, stripped of grammatical endings). Lacan contrasts the semanteme with the pure signifier to argue
+that meaning is not locked inside individual word-roots, but emerges purely from the differential network between signifiers.
+
+-Rare Psychiatric & Clinical Terms
+Trained as a classical psychiatrist before turning to psychoanalysis, Lacan frequently deployed 19th- and early-20th-century clinical terms that rarely appear in modern English:
+Automatism (Mental Automatism / Automatisme mental): Borrowed from his mentor Gaëtan Gatian de Clérambault. It refers to the psychotic phenomenon where a patient experiences their
+own thoughts, inner speech, or bodily movements as foreign intrusions imposed from the outside—an "echo of thought" (écho de la pensée) where language itself feels like a parasitic machine running inside the head.
+Transitivism: A developmental phenomenon (originally studied by Charlotte Bühler) where a young child confuses their own actions and sensations with those of another child—for example,
+hitting another child and then crying as if they were the one struck. Lacan uses this in "The Mirror Stage" and "Aggressiveness in Psychoanalysis" to prove that the early ego is fundamentally alienated and indistinguishable from its visual counterpart.
+Caput mortuum: Literally "dead head" in Latin—an old alchemical term for the worthless, inert residue left at the bottom of a retort after distillation. Lacan uses it in "Seminar on 'The Purloined Letter'"
+to describe the leftover remainder of the Symbolic operation: the dead, meaningless letter or traumatic real that cannot be assimilated into sense.
+Discordance: Adapted from French psychiatrist Philippe Chaslin’s term for schizophrenia. Lacan uses it to describe the structural split between what a subject says, what they feel, and
+how they act—a fundamental disharmony inherent to being a speaking creature.
+
+-Philosophical & Temporal Coinages To break away from linear cause-and-effect thinking, Lacan introduced specialized grammatical and philosophical terms:
+Future Anterior (Futur antérieur): A grammatical tense ("will have been"). Lacan uses this extensively to describe the temporality of the subject: you never are a fixed self in the
+present; rather, you will have been what you are becoming only after a future signifier retroactively gives your past its final meaning.
+Ex-sistence: Written with a hyphen (adapted from Heidegger's Ek-sistenz). Rather than "existence" (being comfortably present inside a system), ex-sistence means "standing outside."
+Lacan uses it to describe the Real and jouissance: things that are excluded from the Symbolic order yet exert a constant, destabilizing gravitational pull on it from the outside.
+Apophansis: An Aristotelian logical term referring to a declarative statement that reveals or uncovers something as either true or false. Lacan invokes it to distinguish between
+speech that merely communicates social pleasantries ("empty speech") and speech that cuts open unconscious truth ("full speech").
+Sublation (Aufhebung): Lacan’s French translation (relève or suppression) of Hegel’s notoriously untranslatable German verb, which simultaneously means "to cancel/abolish,"
+"to preserve," and "to lift up." Lacan uses it to describe how entering language destroys raw biological immediacy while preserving it as a repressed symbolic trace.
+
+Mathematical & Logical TermsLacan used topology and set theory not as metaphors, but as exact structural models ("mathemes") for how the unconscious operates without relying on visual intuition:
+Unariness / The Unary Trait (Trait unaire): Adapted from Freud’s einziger Zug ("single trait") and mathematical set theory. It is the most elementary, stripped-down mark of pure difference—like a notch carved on a bone to count a kill. 
+Before a subject has an ego or an identity, they latch onto a single, meaningless detail from the Big Other (a tone of voice, a gesture, a scar) that serves as the foundational anchor of identification.Suture: Borrowed from surgery and later 
+formalized by Lacan’s student Jacques-Alain Miller. In logic and psychoanalysis, suture describes the paradoxical operation by which the absent, barred subject ($\$$) is "stitched" into the signifying chain—specifically through the number z
+ero, which represents a lack while simultaneously counting as "one" unit so that counting (1, 2, 3...) can begin.Algorithm: In "The Instance of the Letter," Lacan calls his inverted Saussurean formula ($\frac{S}{s}$) an algorithm. 
+Unlike an algebraic equation that solves for a hidden meaning, an algorithm is a purely formal, mechanical rule for manipulating symbols without needing to understand what they "mean"—showing that the unconscious works like a mindless combinatorial machine.
+Invagination / Cross-cap: Topological terms used to describe surfaces where the inside folds seamlessly into the outside. Lacan uses the cross-cap (a sphere with a self-intersecting twist) to map the relation between the subject and 
+objet petit a: if you cut out the "missing piece" (objet a), the remaining surface collapses into a flat Möbius strip—demonstrating that fantasy is the topological patch that holds our sense of reality together.
+Classical Drama, Law, & Greek PhilosophyProsopopoeia: A rhetorical device in which an absent, dead, or inanimate thing is represented as speaking (e.g., in "The Freudian Thing," Lacan famously stages a theatrical monologue where Truth itself speaks in the 
+first person: "I, truth, speak"). Lacan uses it to show that truth is not an objective fact waiting to be discovered, but a voice that speaks through slips, errors, and symptoms.
+Atè: Borrowed from Greek tragedy (specifically Sophocles’ Antigone, which Lacan analyzes alongside Écrits). Atè denotes the dark, fatal destiny, family curse, or tragic limit that drives a hero past human laws and common sense into ruin—marking the terrifying 
+boundary where ethical desire collides with jouissance.
+Tuché and Automaton: Taken directly from Aristotle’s Physics (Book II) to split the concept of "chance" in two:
+Automaton: The automatic, deterministic network of signifiers—the predictable, repetitive cycling of thoughts, habits, and associations.
+Tuché: The missed encounter with the Real—a sudden, traumatic shock or stroke of fate that pierces through the automatic chain of language (like waking up from a dream at the exact moment the nightmare hits its core truth).
+Usufruct: A Roman legal term denoting the right to enjoy and use someone else’s property without owning it or destroying its substance. Lacan uses usufruct to define the legal and ethical limit of jouissance: language grants you the temporary use of your body 
+and speech, but you never fully "own" yourself.
+Biological & Zoological TermsIn "The Mirror Stage" and "Aggressiveness in Psychoanalysis," Lacan draws on evolutionary biology and animal behavior (ethology) to explain why humans are uniquely fractured compared to animals:
+Prematuration / Fetalization: Borrowed from Dutch anatomist Louis Bolk. It refers to the biological fact that human infants are born neurologically unfinished—helpless, uncoordinated, and dependent far longer than other primates. 
+For Lacan, this anatomical insufficiency is the exact trigger that forces the infant to cling prematurely to its visual reflection in the Mirror Stage.
+Gestalt: A German psychological term meaning a unified, holistic visual form. Lacan argues that the infant’s recognition of its own Gestalt in the mirror gives it an intoxicating illusion of bodily mastery that sharply contradicts 
+its actual, fragmented motor helplessness (corps morcelé).
+Mimicry (Homochromy & Homomorphism): Drawn from sociologist Roger Caillois’s studies of insects (such as praying mantises that blend into leaves). Lacan cites insect mimicry to prove that visual captivation in nature is not always about 
+survival or adaptation—sometimes an organism dissolves into its surrounding space purely out of a spatial, imaginary fascination.
+
 
 {The latest Slavoj Zizek(..m/k:')}
 Introduction: Materialism and quantum criticism
@@ -43,7 +107,15 @@ III Singular: Politics in a quantum world
 
 Variations
 Variation 1--Frozen beauty:Rovelli, Deleuze and the Stoics
-Variation 2--
+Variation 2--No substitute for true universals
+Variation 3--Pure voice, pure sound:Beethoven, Globokar, Act
+Variation 4--Acts of reconciliaton
+Variation 5--Moderately conservative communism
+Variation 6--The paintedd void
+Variation 7--The many monsters of the cinema
+Variation 8--Sexual superpositions
+Variation 9--Make the kitchen maid king
+Conclusion: The hunger to be something
 
 T
 I

@@ -1,63 +1,73 @@
 Slavoj Zizek and Lacanian Analysis
 
 ""Ecrits""/:-;'
+--I--'
 Seminar on "The Purloined Letter"
-
+--II--'
+On My Antecedents
 Beyond the "Reality Principle"
+The Mirror Stage as Formative of the I Function as Revealed in Psychoanalytic Experience
+Aggressiveness in Psychoanalysis
 A Theoretical Introduction to the Functions of Psyhoanalysis in Criminology
-
+Presentation on Psychical Causality
+--III--'
+Logical Time and the Assertion of Anticipated Certainty
 Presentation on Transference
-
+--IV--'
+On the Subject Who Is Finally in Question
 The Function and Field of Speech and Language in Psychoanalysis
+Variations on the Standard Treatment
+On a Purpose
+Introduction to Jean Hyppolite's Commentary on Freud's "Verneinung"
+Response to Jean Hyppolite's Commentary on Freud's "Verneinung"
 The Freudian Thing, or the Meaning of the Return to Freud in Psychoanalysis
+Psychoanalysis and Its Teaching
+The Situation of Psychoanalysis and the Training of Psychoanalysts in 1956
 The Instance of the Letter in the Unconscious, or Reason Since Freud
-
+--V--'
+On a Question Prior to Any Possible Treatment of Psychosis
 The Direction of the Treatment and the Principles of Its Power
+Remarks on Daniel Lagache's Presentation: "Psychoanalysis and Personality Structure"
 The Signification of the Phallus
 Guiding Remarks for a Convention on Female Sexuality
-
+--VI--'
+The Youth of Gide, or the Letter and Desire
 Kant with Sade
-
+--VII--'
 The Subversion of the Subject and the Dialectic of Desire in the Freudian Unconscious
 Position of the Unconscious
 On Freud's "Trieb" and the Psychoanalyst's Desire
 Science and Truth
-
+---A Glossary---
 ""Ecrits""/:-;'Jacques Lacan(.mr)
 ""Strategy,Example,Purpose in Écrits
 Classical Rhetoric,"Catachresis, Hypallage",Proves that Freudian mechanisms (condensation/displacement) are exact structural equivalents of literary tropes.
 Archaic Psychiatry,"Transitivism, Automatism",Grounds abstract theory in concrete clinical observations of psychosis and infant development.
 Alchemical / Latin Terms,"Caput mortuum, Ex-sistence","Captures the stubborn, unassimilable remainder (the Real) that resists everyday language."/""
--Rhetorical & Linguistic Obscurities
-In essays like "The Instance of the Letter" and "The Function and Field of Speech," Lacan raids classical rhetoric to show that the unconscious operates through intricate linguistic figures:
-Catachresis: A forced or "abusive" metaphor used when a language lacks a literal word for something (e.g., the "leg" of a table, or the "eye" of a needle). Lacan uses it to show that language
-is fundamentally built on gaps; metaphor is not just poetic decoration, it is a structural necessity to patch holes in the Symbolic order.
-Litotes: An understatement that expresses an affirmative by negating its contrary (e.g., saying "not bad" to mean "good"). Lacan cites litotes to explain how unconscious
+-Rhetorical & Linguistic Obscurities. In essays like "The Instance of the Letter" and "The Function and Field of Speech," 
+Lacan raids classical rhetoric to show that the unconscious operates through intricate linguistic figures:
+-Catachresis: A forced or "abusive" metaphor used when a language lacks a literal word for something (e.g., the "leg" of a table, or the "eye" of a needle). 
+Lacan uses it to show that language is fundamentally built on gaps; metaphor is not just poetic decoration, it is a structural necessity to patch holes in the Symbolic order.
+-Litotes: An understatement that expresses an affirmative by negating its contrary (e.g., saying "not bad" to mean "good"). Lacan cites litotes to explain how unconscious
 desire sneaks past censorship—saying something by pretending not to say it, much like Freud's concept of negation (Verneinung).
-Antonomasia: Substituting a descriptive title or epithet for a proper name (e.g., calling Aristotle "The Philosopher" or a seducer "a Don Juan").
+-Antonomasia: Substituting a descriptive title or epithet for a proper name (e.g., calling Aristotle "The Philosopher" or a seducer "a Don Juan").
 Lacan uses this to illustrate how a person’s unique identity is swallowed up and defined by social roles and master-signifiers.
-Hypallage: A rhetorical figure where a modifier is syntactically transferred from the noun it logically belongs to onto a neighboring word (e.g., "a sleepless bed" instead of "a sleepless person in bed").
-For Lacan, this demonstrates how unconscious affect slides across the signifying chain, attaching emotion to seemingly random objects.
-Semanteme: A linguistic unit carrying core lexical meaning (the root of a word, stripped of grammatical endings). Lacan contrasts the semanteme with the pure signifier to argue
-that meaning is not locked inside individual word-roots, but emerges purely from the differential network between signifiers.
-
--Rare Psychiatric & Clinical Terms
+-Hypallage: A rhetorical figure where a modifier is syntactically transferred from the noun it logically belongs to onto a neighboring word
+(e.g., "a sleepless bed" instead of "a sleepless person in bed"). For Lacan, this demonstrates how unconscious affect slides across the signifying chain, 
+attaching emotion to seemingly random objects.
+-Semanteme: A linguistic unit carrying core lexical meaning (the root of a word, stripped of grammatical endings). Lacan contrasts the semanteme with the 
+pure signifier to argue that meaning is not locked inside individual word-roots, but emerges purely from the differential network between signifiers.
+--Rare Psychiatric & Clinical Terms--
 Trained as a classical psychiatrist before turning to psychoanalysis, Lacan frequently deployed 19th- and early-20th-century clinical terms that rarely appear in modern English:
-Automatism (Mental Automatism / Automatisme mental): Borrowed from his mentor Gaëtan Gatian de Clérambault. It refers to the psychotic phenomenon where a patient experiences their
-own thoughts, inner speech, or bodily movements as foreign intrusions imposed from the outside—an "echo of thought" (écho de la pensée) where language itself feels like a parasitic machine running inside the head.
-Transitivism: A developmental phenomenon (originally studied by Charlotte Bühler) where a young child confuses their own actions and sensations with those of another child—for example,
-hitting another child and then crying as if they were the one struck. Lacan uses this in "The Mirror Stage" and "Aggressiveness in Psychoanalysis" to prove that the early ego is fundamentally alienated and indistinguishable from its visual counterpart.
-Caput mortuum: Literally "dead head" in Latin—an old alchemical term for the worthless, inert residue left at the bottom of a retort after distillation. Lacan uses it in "Seminar on 'The Purloined Letter'"
-to describe the leftover remainder of the Symbolic operation: the dead, meaningless letter or traumatic real that cannot be assimilated into sense.
-Discordance: Adapted from French psychiatrist Philippe Chaslin’s term for schizophrenia. Lacan uses it to describe the structural split between what a subject says, what they feel, and
-how they act—a fundamental disharmony inherent to being a speaking creature.
-
--Philosophical & Temporal Coinages To break away from linear cause-and-effect thinking, Lacan introduced specialized grammatical and philosophical terms:
-Future Anterior (Futur antérieur): A grammatical tense ("will have been"). Lacan uses this extensively to describe the temporality of the subject: you never are a fixed self in the
-present; rather, you will have been what you are becoming only after a future signifier retroactively gives your past its final meaning.
-Ex-sistence: Written with a hyphen (adapted from Heidegger's Ek-sistenz). Rather than "existence" (being comfortably present inside a system), ex-sistence means "standing outside."
-Lacan uses it to describe the Real and jouissance: things that are excluded from the Symbolic order yet exert a constant, destabilizing gravitational pull on it from the outside.
-Apophansis: An Aristotelian logical term referring to a declarative statement that reveals or uncovers something as either true or false. Lacan invokes it to distinguish between
+-Automatism (Mental Automatism / Automatisme mental): Borrowed from his mentor Gaëtan Gatian de Clérambault.
+-Transitivism: Lacan uses this in "The Mirror Stage" and "Aggressiveness in Psychoanalysis" to prove that the early ego is fundamentally alienated and indistinguishable from its visual counterpart. 
+-Caput mortuum: Lacan uses it in "Seminar on 'The Purloined Letter'"
+-Discordance: Adapted from French psychiatrist Philippe Chaslin, Lacan uses it to describe the structural split between what a subject says, 
+what they feel, and how they act—a fundamental disharmony inherent to being a speaking creature.
+--Philosophical & Temporal Coinages--
+-Future Anterior (Futur antérieur): Lacan uses this extensively to describe the temporality of the subject.
+-Ex-sistence: Written with a hyphen (adapted from Heidegger's Ek-sistenz). Lacan uses it to describe the Real and jouissance
+-Apophansis: An Aristotelian logical term referring to a declarative statement that reveals or uncovers something as either true or false. Lacan invokes it to distinguish between
 speech that merely communicates social pleasantries ("empty speech") and speech that cuts open unconscious truth ("full speech").
 Sublation (Aufhebung): Lacan’s French translation (relève or suppression) of Hegel’s notoriously untranslatable German verb, which simultaneously means "to cancel/abolish,"
 "to preserve," and "to lift up." Lacan uses it to describe how entering language destroys raw biological immediacy while preserving it as a repressed symbolic trace.
